@@ -1,0 +1,37 @@
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: cinema_booking
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/cinema_booking_schema.sql:/docker-entrypoint-initdb.d/1_schema.sql
+      - ./database/cinema_booking_seed.sql:/docker-entrypoint-initdb.d/2_seed.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-prootpassword"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: CinemaBooking.Api/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      ConnectionStrings__DefaultConnection: "Server=mysql;Port=3306;Database=cinema_booking;User=root;Password=rootpassword;"
+      Jwt__Key: "CHANGE_ME_TO_A_RANDOM_SECRET_AT_LEAST_32_CHARACTERS_LONG"
+      Jwt__Issuer: "CinemaBookingApi"
+      Jwt__Audience: "CinemaBookingClient"
+    ports:
+      - "5285:8080"
+
+volumes:
+  mysql_data:

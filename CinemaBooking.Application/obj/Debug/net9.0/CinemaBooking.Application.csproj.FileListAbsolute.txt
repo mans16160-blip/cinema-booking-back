@@ -1,0 +1,15 @@
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\bin\Debug\net9.0\CinemaBooking.Application.deps.json
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\bin\Debug\net9.0\CinemaBooking.Application.dll
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\bin\Debug\net9.0\CinemaBooking.Application.pdb
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\bin\Debug\net9.0\CinemaBooking.Domain.dll
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\bin\Debug\net9.0\CinemaBooking.Domain.pdb
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.csproj.AssemblyReference.cache
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.AssemblyInfoInputs.cache
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.AssemblyInfo.cs
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.csproj.CoreCompileInputs.cache
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBo.47192FFF.Up2Date
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.dll
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\refint\CinemaBooking.Application.dll
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\CinemaBooking.Application.pdb
+C:\Users\mans9\downloads\CinemaBookingCRUD\CinemaBooking.Application\obj\Debug\net9.0\ref\CinemaBooking.Application.dll
